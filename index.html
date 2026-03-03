@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Make him jizz!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Global Space Theme Background -->
+    <div class="starfield"></div>
+    <div class="celestial-bg celestial-1"></div>
+    <div class="celestial-bg celestial-2"></div>
+
+    <!-- Page 1: Landing Screen -->
+    <div class="screen" id="landing-screen">
+        <h1 class="landing-title">Make him jizz!</h1>
+        <button class="start-btn" id="start-btn" aria-label="Start Button">
+            <svg class="rocket-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M12 2.5C12 2.5 7.5 7 7.5 13.5C7.5 15.6 8.5 17.5 10 18.7L9 21.5L12 20.5L15 21.5L14 18.7C15.5 17.5 16.5 15.6 16.5 13.5C16.5 7 12 2.5 12 2.5Z"/>
+            </svg>
+            <span class="btn-text">Start</span>
+            <div id="exhaust-particles"></div>
+        </button>
+    </div>
+
+    <!-- Page 2: Game Screen -->
+    <div class="screen" id="game-screen">
+        <div class="game-header" id="game-header">
+            <h2>Click all 5 rockets in 10 seconds!</h2>
+            <div class="timer-container">
+                <svg class="timer-ring" width="60" height="60">
+                    <circle id="timer-circle" cx="30" cy="30" r="25" fill="transparent" stroke="#00c3ff" stroke-width="4" stroke-linecap="round"></circle>
+                </svg>
+                <div id="timer-text" class="timer-text">10</div>
+            </div>
+        </div>
+        
+        <!-- Countdown Overlay -->
+        <div id="countdown-overlay">
+            <div id="countdown-text">3</div>
+        </div>
+
+        <div class="silhouette-container" id="silhouette">
+            <div class="image-reveal" id="reveal-container">
+                <img src="assets/final-image.png" alt="Final Reveal Image" id="reveal-image-elem" />
+            </div>
+            
+            <div id="objects-canvas"></div>
+        </div>
+        
+        <div class="overlay overlay-lose" id="lose-overlay">
+            <h2>Time's up loser</h2>
+            <button class="action-btn restart-btn">Restart</button>
+        </div>
+        
+        <div class="overlay overlay-win" id="win-overlay">
+            <h2 class="glow-text">Congrats! You're a jizzler 🚀</h2>
+            <button class="action-btn replay-btn" style="margin-top: 2rem;">Replay</button>
+        </div>
+    </div>
+
+    <!-- Audio Placeholders (Optional Polish) -->
+    <!-- We'll trigger HTML5 audio in JS if available, else skip gracefully -->
+
+    <script src="script.js"></script>
+</body>
+</html>
